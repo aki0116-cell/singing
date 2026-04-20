@@ -1,0 +1,8 @@
+{
+    // 1. 強制讓這個專案使用你的 Conda 環境
+    "python.defaultInterpreterPath": "env_backend_web_ktv",
+    "python.analysis.extraPaths": [
+        "./web_modules",
+    ],
+
+}

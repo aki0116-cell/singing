@@ -1,0 +1,11 @@
+{
+    "DB_TYPE": "mssql+aioodbc",
+    "DB_HOST": "127.0.0.1",
+    "DB_NAME": "music_db",
+    "DB_DRIVER": "ODBC Driver 17 for SQL Server",
+    "DB_USER": "113352014-musicdb-w",
+    "DB_PASSWORD": "113352014-musicdb",
+    "TRUSTED_CONNECTION": "no",
+    "TrustServerCertificate": "yes",
+    "ConnectTimeout": "30"
+}

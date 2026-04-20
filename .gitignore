@@ -1,0 +1,21 @@
+# --- 數據庫與私密設定 (Database & Secrets) ---
+# 這些檔案包含連線資訊與密鑰，絕對不能上傳
+.env
+databass/db_config/i3s_config.json
+databass/db_config/m_sq_config.json
+databass/db_config/r_sq_config.json
+
+# --- Python 快取與編譯檔 (Python Cache) ---
+# 這些是自動產生的，不屬於原始碼
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- 專案元數據與日誌 (Metadata & Logs) ---
+metadata/
+*.log
+
+# --- 操作系統產生的雜物 ---
+.DS_Store
+Thumbs.db

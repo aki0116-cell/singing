@@ -1,0 +1,18 @@
+
+CREATE LOGIN [113352014-rowdb-r]
+WITH PASSWORD = '113352014-rowdb';
+
+CREATE LOGIN [113352014-rowdb-w]
+WITH PASSWORD = '113352014-rowdb';
+
+use row_db
+
+CREATE USER [113352014-rowdb-r] FOR LOGIN [113352014-rowdb-r];
+CREATE USER [113352014-rowdb-w] FOR LOGIN [113352014-rowdb-w];
+
+ALTER ROLE db_datareader ADD MEMBER [113352014-rowdb-r];
+
+ALTER ROLE db_datawriter ADD MEMBER [113352014-rowdb-w];
+USE row_db;
+
+ALTER ROLE db_datareader ADD MEMBER [113352014-rowdb-w];

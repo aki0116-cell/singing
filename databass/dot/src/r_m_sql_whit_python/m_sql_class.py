@@ -1,0 +1,4 @@
+class MusicSql:
+
+    @staticmethod
+    
